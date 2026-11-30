@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Cuvinte cheie: [voucher Tezyo](https://cuponoman.ro/magazin/tezyo), [cupon Tezyo](https://cuponoman.ro/magazin/tezyo), [cod promotional Tezyo](https://cuponoman.ro/magazin/tezyo), [cod reducere Tezyo](https://cuponoman.ro/magazin/tezyo) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod promotional, cod reducere, voucher, [cupon Tezyo](https://cuponoman.ro/magazin/tezyo) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
